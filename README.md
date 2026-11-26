@@ -34,7 +34,7 @@ The flagship is the **[Cited Brief System](systems/cited-brief-system/SKILL.md)*
 **2. Install as Claude skills.** Every agent and system is a self-contained Claude skill. Drop the ones you want into your skills directory (e.g. `~/.claude/skills/` for [Claude Code](https://claude.com/claude-code)) and Claude reaches for the right one when you describe what you're doing.
 
 ```bash
-git clone https://github.com/MariusGithub13/open-deal-kit.git
+git clone https://github.com/devaland-ai/open-deal-kit.git
 mkdir -p ~/.claude/skills
 cp -r open-deal-kit/agents/*/  ~/.claude/skills/
 cp -r open-deal-kit/systems/*/ ~/.claude/skills/
