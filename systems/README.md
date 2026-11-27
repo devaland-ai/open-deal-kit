@@ -15,4 +15,4 @@ The flagship is the **Cited Brief System** paired with the **[Citation Checker](
 
 ---
 
-> See the Cited Brief System run automatically across a full data room: https://os.devaland.com/sample-brief
+> See the Cited Brief System run automatically across a full data room: https://getdealos.tech/sample-brief

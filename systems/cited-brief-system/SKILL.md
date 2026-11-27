@@ -50,4 +50,4 @@ For an independent second check, run the [Citation Checker](../../agents/citatio
 
 > *Analytical tool, not investment, legal, tax or accounting advice. Always check the output against the source documents.*
 
-> This is the same method that runs automatically inside Deal OS across a whole data room. See a live cited brief: https://os.devaland.com/sample-brief
+> This is the same method that runs automatically inside Deal OS across a whole data room. See a live cited brief: https://getdealos.tech/sample-brief

@@ -33,4 +33,4 @@ Pair with the [Citation Checker](../../agents/citation-checker/SKILL.md) so ever
 
 > *Analytical tool, not investment, legal, tax or accounting advice. Always check against the source documents.*
 
-> See a full cited brief, the input this memo is built from: https://os.devaland.com/sample-brief
+> See a full cited brief, the input this memo is built from: https://getdealos.tech/sample-brief

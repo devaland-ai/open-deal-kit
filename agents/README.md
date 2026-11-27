@@ -50,4 +50,4 @@ The agents are ordered to follow a real deal. Feed the output of one into the ne
 
 > *These agents are analytical tools to speed up your own judgment. They are not investment, legal, tax or accounting advice, and they do not replace your own verification or your advisers. Always check an agent's output against the source documents.*
 
-> See it run on a live deal, a real source-cited brief: https://os.devaland.com/sample-brief
+> See it run on a live deal, a real source-cited brief: https://getdealos.tech/sample-brief

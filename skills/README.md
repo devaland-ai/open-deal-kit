@@ -94,4 +94,4 @@ Several of these are also available as fully installable, prompt-complete **[age
 
 > *These skills are analytical tools to speed up your own judgment. They are not investment, legal, tax or accounting advice, and they do not replace your own verification or your advisers. Always check the output against the source documents.*
 
-> See the discipline run automatically on a full deal: https://os.devaland.com/sample-brief
+> See the discipline run automatically on a full deal: https://getdealos.tech/sample-brief

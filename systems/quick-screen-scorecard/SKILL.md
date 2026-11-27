@@ -34,4 +34,4 @@ Mark any criterion you can't assess as "unknown" and don't guess. Total the scor
 
 > *Analytical tool, not investment, legal, tax or accounting advice. Always check against the source documents.*
 
-> See a full cited deal read: https://os.devaland.com/sample-brief
+> See a full cited deal read: https://getdealos.tech/sample-brief

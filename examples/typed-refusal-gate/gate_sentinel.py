@@ -6,7 +6,7 @@ in the documents and carry a source. A refusal is not an error; it is the reques
 
 Gate: typed-refusal v0.1.1 by Andrew Stevens (Loretta Compliance), MIT, https://github.com/GrayWolfOne21/typed-refusal
   pip install "git+https://github.com/GrayWolfOne21/typed-refusal@892b0a0"
-Documents: the four synthetic Sentinel PDFs published at https://os.devaland.com/static/sample-sources/
+Documents: the four synthetic Sentinel PDFs published at https://getdealos.tech/static/sample-sources/
 Locator format (Loretta's): "<Document_Name> :: <Page_Number> :: <Section_or_Block_ID>"
 
 Run: python3 gate_sentinel.py            (downloads the four PDFs, checks their SHA-256, writes receipt.json)
@@ -16,7 +16,7 @@ from typed_refusal import Contract, FieldRule, evaluate
 from typed_refusal.contract import Source
 from typed_refusal.gate import seal
 
-BASE = "https://os.devaland.com/static/sample-sources/"
+BASE = "https://getdealos.tech/static/sample-sources/"
 DOCS = ("Project_Sentinel_CIM.pdf", "Sentinel_Financial_Statements.pdf",
         "Sentinel_2025_Tax_Return.pdf", "Sentinel_Management_Call_Notes.pdf")
 def sha(name):

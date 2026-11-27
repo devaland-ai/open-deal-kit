@@ -1,7 +1,7 @@
 # Security
 
 The kit is prompts and skill files; nothing here runs on its own or sends anything anywhere. Two things do
-act: the example in `examples/typed-refusal-gate/` downloads four public PDFs from `os.devaland.com` and
+act: the example in `examples/typed-refusal-gate/` downloads four public PDFs from `getdealos.tech` and
 installs a third-party package from a pinned commit, and anything you paste into a prompt goes wherever that
 chat goes, so keep deal documents out of the issues here.
 

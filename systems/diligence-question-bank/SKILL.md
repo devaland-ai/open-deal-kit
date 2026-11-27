@@ -63,4 +63,4 @@ Using the gaps and red flags from my diligence so far (pasted below), tailor thi
 
 > *Analytical tool, not investment, legal, tax or accounting advice.*
 
-> See it run on a live deal: https://os.devaland.com/sample-brief
+> See it run on a live deal: https://getdealos.tech/sample-brief

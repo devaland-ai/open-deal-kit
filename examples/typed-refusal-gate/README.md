@@ -5,7 +5,11 @@ present in the documents and carry a source; otherwise the gate refuses, names t
 request list for the seller. Nothing is filled in.
 
 - Gate: [typed-refusal](https://github.com/GrayWolfOne21/typed-refusal) v0.1.1 by Andrew Stevens (Loretta Compliance), MIT.
-- Deal: the synthetic Project Sentinel documents, public at https://os.devaland.com/static/sample-sources/
+- Deal: the four synthetic Project Sentinel documents, public at
+  https://getdealos.tech/static/sample-sources/Project_Sentinel_CIM.pdf
+  https://getdealos.tech/static/sample-sources/Sentinel_Financial_Statements.pdf
+  https://getdealos.tech/static/sample-sources/Sentinel_2025_Tax_Return.pdf
+  https://getdealos.tech/static/sample-sources/Sentinel_Management_Call_Notes.pdf
 - Locators in Loretta's format: `<Document_Name> :: <Page_Number> :: <Section_or_Block_ID>`, each with the SHA-256 of
   the document it points to.
 

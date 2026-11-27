@@ -147,4 +147,4 @@ Jump to: [Thesis, sourcing & outreach](#thesis-sourcing--outreach) · [Reading a
 
 > *These prompts are analytical tools to speed up your own judgment and help you read deals faster. They are not investment, legal, tax or accounting advice, and they do not replace your own verification or your advisers. Always check the output against the source documents, which is exactly what the cited rule is built to let you do.*
 
-> Want to see this discipline run automatically across a whole data room? Here's a real, source-cited brief on a sample deal: https://os.devaland.com/sample-brief
+> Want to see this discipline run automatically across a whole data room? Here's a real, source-cited brief on a sample deal: https://getdealos.tech/sample-brief

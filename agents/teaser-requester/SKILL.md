@@ -34,4 +34,4 @@ Rules: Match the formality to the counterparty. Don't promise valuation or terms
 
 > *These agents are analytical tools to speed up your own judgment and help you read deals faster. They are not investment, legal, tax or accounting advice, and they do not replace your own verification or your advisers. Always check an agent's output against the source documents.*
 
-> Want to see this run on a live deal? Here's a real, source-cited brief: https://os.devaland.com/sample-brief
+> Want to see this run on a live deal? Here's a real, source-cited brief: https://getdealos.tech/sample-brief
